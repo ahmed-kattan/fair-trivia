@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A random vote as a baseline: how often a blind table catches the spy</title>
+<meta name="description" content="If everyone at a Who&#x27;s the Spy table voted at random, how often would they catch the spy? The answer is a baseline that a good table has to beat. I worked ">
+<link rel="canonical" href="https://ahmed-kattan.github.io/fair-trivia/a-random-vote-as-a-baseline-how-often-a-blind-table-catches-the-spy/">
+<link rel="alternate" type="application/rss+xml" title="Fair Trivia" href="https://ahmed-kattan.github.io/fair-trivia/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A random vote as a baseline: how often a blind table catches the spy", "datePublished": "2026-12-25", "author": {"@type": "Person", "name": "Ahmed Moaz"}, "mainEntityOfPage": "https://ahmed-kattan.github.io/fair-trivia/a-random-vote-as-a-baseline-how-often-a-blind-table-catches-the-spy/", "isPartOf": {"@type": "Blog", "name": "Fair Trivia", "url": "https://ahmed-kattan.github.io/fair-trivia/"}}</script>
+<style>table{border-collapse:collapse;margin:1rem 0}td,th{border:1px solid currentColor;padding:.3rem .5rem;text-align:left;opacity:.95}h1{line-height:1.25}h2{margin-top:2rem}img{max-width:100%}.more ul{padding-left:1.1rem}body{max-width:40rem;margin:2.5rem auto;padding:0 1.2rem;font:18px/1.7 Georgia,'Times New Roman',serif;color:#2b2622;background:#fbf8f2}a{color:#9a3b12}h1{font-size:2rem;font-weight:normal}h2{font-size:1.3rem;font-style:italic;font-weight:normal}header{text-align:center;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}footer,.meta{font-size:.85rem;color:#7a6f63}</style>
+</head>
+<body>
+<header><p><a href="/fair-trivia/">Fair Trivia</a></p><p><a href="/fair-trivia/about/">About</a> &middot; <a href="/fair-trivia/feed.xml">RSS</a></p></header>
+<main>
+<article>
+<h1>A random vote as a baseline: how often a blind table catches the spy</h1>
+<p class="meta">Ahmed Moaz &middot; <time datetime="2026-12-25">25 December 2026</time></p>
+<p>If everyone at a Who's the Spy table voted at random, how often would they catch the spy? The answer is a baseline that a good table has to beat. I worked it out.</p>
+<h2>The assumption</h2>
+<p>Each civilian knows nothing and names one of the other players at random. A lone spy is among them. A civilian cannot vote for themselves, so with n players a civilian chooses among n minus 1.</p>
+<h2>One civilian</h2>
+<p>The chance that one civilian names the spy is 1 in (n minus 1).</p>
+<table><thead><tr><th>Players</th><th>Chance one random vote names the spy</th></tr></thead><tbody><tr><td>4</td><td>33.3%</td></tr><tr><td>5</td><td>25.0%</td></tr><tr><td>6</td><td>20.0%</td></tr><tr><td>7</td><td>16.7%</td></tr><tr><td>8</td><td>14.3%</td></tr></tbody></table>
+<h2>Does anyone name the spy?</h2>
+<p>The chance that nobody names the spy is (1 minus 1/(n minus 1)) raised to the power of the number of civilian voters, n minus 1. For four players, that is (2/3) cubed, which is 29.6%. For six, (4/5) to the fifth, 32.8%. For eight, (6/7) to the seventh, 34.0%.</p>
+<p>So about a third of blind rounds let the spy escape without a single vote, and a spy who escapes scores a point.</p>
+<h2>Why this is only a baseline</h2>
+<p>Real voters are not blind. They have clues, and a good table beats these odds easily. The baseline tells you what luck alone would do.</p>
+<h2>What it suggests</h2>
+<ol><li><strong>A larger table does not make the spy safer in a vote,</strong> because each voter has a smaller chance but there are more of them.</li><li><strong>The spy's escape chance with random votes is close to a third.</strong> That is the floor for a spy who blends in.</li><li><strong>A table that catches the spy more than a third of the time is doing better than chance.</strong></li></ol>
+<h2>The points</h2>
+<p>A civilian who names a spy scores 1. A spy nobody names scores 1. A lone spy caught can score by naming the word, one in ten by blind guess.</p>
+<h2>Where to play</h2>
+<p><a href="https://playboardit.com/play/whos-the-spy">Boardit's Who's the Spy</a> is free in a browser, for three to eight players online.</p>
+<h2>Over three rounds</h2>
+<p>If everyone at a table of eight voted at random, a voter would expect 0.43 points from naming a spy over three rounds. That is the baseline any real table should beat.</p>
+<h2>The baseline in a line</h2>
+<p>About a third of blind votes miss the spy.</p>
+<p><em>Ahmed Moaz builds Boardit, a free browser game site.</em></p>
+</article>
+<aside class="more"><h2>More on Fair Trivia</h2><ul><li><a href="/fair-trivia/easy-pictionary-words-that-are-one-object-40-quick-nouns-sorted-by-the-first-sha/">Easy pictionary words that are one object: 40 quick nouns sorted by the first shape you draw</a></li><li><a href="/fair-trivia/snakes-and-ladders-boards-you-can-draw-yourself-a-paper-board-in-nine-steps/">Snakes and ladders boards you can draw yourself: a paper board in nine steps</a></li><li><a href="/fair-trivia/a-twelve-week-rotation-for-four-friends-one-game-each-week-with-a-final/">A twelve-week rotation for four friends: one game each week, with a final</a></li></ul></aside>
+</main>
+<footer><p>Written by Ahmed Moaz.</p></footer>
+</body>
+</html>
